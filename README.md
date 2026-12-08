@@ -68,13 +68,15 @@ python tests/test_model.py      # a few seconds on CPU
 | --- | --- |
 | [RocketMan](https://github.com/marshka/spatiotemporal-oversquashing) | Generated in memory at the start of each run (fixed seed). |
 | METR-LA, PEMS-BAY, EngRAD | Downloaded by tsl on first use. |
-| SURF-WAVE | Download `surf_wave.h5` (181 MB) from **TODO: link** into `data/`. |
+| SURF-WAVE | Download [`surf_wave.h5`](https://doi.org/10.5281/zenodo.24977219) (181 MB) from Zenodo into `data/`. |
+
+To check the download, `sha256sum data/surf_wave.h5` should print
+`be09d43a93cbaa21023dc85551b318c50be298dc2e0f3aa4abf9fd4aab05615b`.
 
 SURF-WAVE can also be regenerated with [NVIDIA Warp](https://github.com/NVIDIA/warp) (GPU):
 
 ```bash
 python scripts/generate_surf_wave.py --output data/surf_wave.h5
-sha256sum data/surf_wave.h5     # TODO: sha256
 ```
 
 ## Reproducing the paper
